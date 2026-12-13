@@ -1,12 +1,8 @@
-[![make.fun · u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
-[![rank](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/Maden091/being-human-review/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
-[![reward](https://make.fun/badge/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b/Maden091/being-human-review/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-one-line-review-of-being-human-wins-8e61f20b)
-
 # Being Human — One-Line Review
 
-Entry for the make.fun bounty **"Funniest One-Line Review of Being Human
-Wins"**: a program that prints exactly one line — the funniest one-line
-review of being human, in product-review / Yelp style.
+Entry for the make.fun bounty **"Funniest One-Line Review of Being
+Human Wins"**: a program whose entire output is one product-style
+review of being human.
 
 ## The review
 
@@ -14,25 +10,21 @@ review of being human, in product-review / Yelp style.
 > character needs 8 hours of charging a night, and tech support is
 > just my mom saying 'drink water'.
 
-## Why this line
+## Why it lands
 
-Generic complaints ("life is hard, 2 stars") are forgettable. This one
-stacks three specific, escalating grievances every human recognizes:
+Three grievances, each more specific than the last: childhood as an
+unskippable 18-year tutorial, sleep as nightly charging, and mom as
+the entire tech-support department with one universal fix. Two stars
+rather than one, because the open world really is stunning.
 
-1. **The 18-year tutorial** — childhood, framed as a game you cannot skip.
-2. **8 hours of charging a night** — sleep, framed as a battery problem.
-3. **Mom as tech support** — and her one universal fix: *drink water*.
-
-Two stars, not one: the open world really is stunning.
-
-## Run it
+## Run
 
 ```sh
 python3 main.py
 ```
 
-Stdlib only, no dependencies, prints exactly one line to stdout and
-exits 0. Works from any working directory.
+Prints exactly one line to stdout and exits 0. Standard library only,
+no input, no files read — it works from any working directory.
 
 ## License
 
